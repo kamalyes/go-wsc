@@ -13,7 +13,7 @@ require (
 	github.com/kamalyes/go-pbmo v0.3.1
 	github.com/kamalyes/go-sqlbuilder v0.9.0
 	github.com/kamalyes/go-toolbox v0.19.4
-	github.com/redis/go-redis/v9 v9.24.0
+	github.com/redis/go-redis/v9 v9.24.1
 	github.com/stretchr/testify v1.12.1
 	google.golang.org/grpc v1.85.0
 	google.golang.org/protobuf v1.36.12
